@@ -1,6 +1,6 @@
 # Stat Watcher
 
-Stat Watcher watches your roblox window while you're training in Super Power Training Simulator and it dms you on discord when something needs your attention. It only looks at the screen. It does not click, type or play for you.
+Stat Watcher watches your roblox window while you're training in Super Power Training Simulator and it dms you on discord when something needs your attention. It only looks at the screen. It does not click, type or play for you. **its purely a QOL tool that observes and reports back to you.**
 
 ## What you'll need
 - Windows 10 or 11
