@@ -70,3 +70,5 @@ Turn on only what you need. The text-reading features use more CPU and memory.
 | No picture from Roblox / Roblox is minimized | Restore the Roblox window |
 | False "not seen" alerts | Raise the alert time, and check the right stats are ticked |
 | Quest text not read | Make sure the quest panel is fully visible and not tiny |
+
+dm `mor.y` on discord for more information!
