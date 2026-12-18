@@ -56,14 +56,14 @@ Turn on only what you need. The text-reading features use more CPU and memory.
 ## Privacy
 - Messages and screenshots go from your PC through the app's server to your Discord DM. Screenshots show only the Roblox window, which can include chat and player names.
 - The server stores your Discord ID, your key, a scrambled ID for your PC, app version, last seen time and counts of starts and alerts.
-- Your key and settings are saved on your PC in `%APPDATA%\stat_watcher_licensed.json`.
+- Your key and settings are saved on your PC in `%APPDATA%\stat_watcher_licensed.json`. 
 
 ## Problems
 | Message or problem | What to do |
 |---|---|
 | Invalid key | Run `/key` and paste the new one |
 | Key is used on another PC | Run `/key` again |
-| Paid role removed / You are not in the server | Check your role in the server |
+| acess role removed / You are not in the server | Check your role in the server |
 | Your access was revoked | Contact the owner |
 | Can't connect to the license server | Check your internet. Some networks block it, so try a VPN |
 | Send failed (Allow DMs from server members) | Turn on direct messages for the server |
