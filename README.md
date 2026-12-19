@@ -10,7 +10,7 @@ Stat Watcher watches your roblox window while you're training in Super Power Tra
 1. Download the ZIP and extract **all** of it. Don't run the app from inside the ZIP, and don't move `StatWatcher.exe` out of its folder.
 2. Open `StatWatcher.exe`. If Windows says it protected your PC, click **More info > Run anyway** (only for a copy from the official download link).
 5. Tick the stats you are training.
-6. Set **Alert after (seconds)**. The default is 30 and the minimum is 5. **recommended 300 seconds**
+6. Set **Alert after (seconds)**. The default is 30 and the minimum is 5. **recommended 120 seconds**
 7. Choose any optional features, then click **Start**.
 
 Keep Roblox open and **not minimized**. Other windows can cover it.
